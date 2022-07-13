@@ -10,7 +10,7 @@ Start listening by clicking Sign in and Login as Guest!
 ![welcome-page](https://soundcloud-files-hdt.s3.us-west-1.amazonaws.com/welcome.png)
 
 ## Home View:
-![home-page](https://soundcloud-files-hdt.s3.us-west-1.amazonaws.com/home-page.png)
+![home-page](https://soundcloud-files-hdt.s3.us-west-1.amazonaws.com/home-page1.png)
 
 ## Technical Details:
 * Built using React/Redux

@@ -1,7 +1,3 @@
-# Soundcloud-Clone
-
-***
-
 Soundcloud Clone is a web application for sharing and listening to music that is inspired by Soundcloud.
 
 Start listening by clicking Sign in and Login as Guest!

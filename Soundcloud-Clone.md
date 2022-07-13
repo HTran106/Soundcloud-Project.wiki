@@ -34,6 +34,7 @@ Start listening by clicking Sign in and Login as Guest!
 - [ ] Download
 - [ ] Likes, followers, followees
 
+[Original Design Docs](https://github.com/HTran106/Soundcloud-Project/wiki/Soundcloud-Clone-Original-Design-Docs)
 
 
 

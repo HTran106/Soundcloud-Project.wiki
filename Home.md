@@ -17,6 +17,8 @@ Start listening by clicking Sign in and Login as Guest!
 * Sequelize
 * Node.js
 * Express.js
+* Csurf.js
+* BCrypt
 * Amazon AWS S3
 * React H5 Audio Player
 * Used SQLite3 during Development and Postgres for Production

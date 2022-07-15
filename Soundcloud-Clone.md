@@ -1,6 +1,18 @@
 Soundcloud Clone is a web application for sharing and listening to music that is inspired by Soundcloud.
 
-Start listening by clicking Sign in and Login as Guest!
+Live Link: 
+[Soundcloud-Clone](https://soundcloud-project.herokuapp.com/)
+Start listening by clicking on Sign in and Log in as Guest.
+
+Locally:
+- User must create your own .env file and an AWS bucket.
+- Inside of the .env file, you will need the following contents:
+* PORT
+* DB_FILE
+* JWT_SECRET
+* JWT_EXPIRES_IN
+* AWS_ACCESS_KEY_ID
+* AWS_SECRET_ACCESS_KEY
 
 ## Welcome View:
 ![welcome-page](https://soundcloud-files-hdt.s3.us-west-1.amazonaws.com/welcome.png)
